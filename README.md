@@ -2,6 +2,10 @@
 
 A shared planner for small groups. Today brings together personal tasks and assigned work. Chats holds the conversation behind each decision. Spaces keeps shared tasks, members and resources together.
 
+[Open the hosted demonstration](https://commonground-living-plans.vercel.app/)
+
+For a quick walkthrough with the private reviewer access sheet, open **Spaces → Workshop plan → Finish backend → Revision history**. Follow each original message to trace the approved deadline change. For a live run, sign in to two separate browser profiles and open **Chats → Studio launch**. Use only fictional data. Changes persist between visits.
+
 ## Living Plans
 
 1. In a space conversation, two people make specific commitments with dates.
