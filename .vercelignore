@@ -1,0 +1,15 @@
+.git
+.local
+.vercel
+.env*
+**/.env*
+dist
+node_modules
+coverage
+supabase/.temp
+supabase/.branches
+*.zip
+*.log
+*.dump
+test-results
+playwright-report

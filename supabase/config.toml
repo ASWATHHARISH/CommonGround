@@ -1,0 +1,7 @@
+project_id = "commonground"
+
+[functions.analyze-commitments]
+enabled = true
+verify_jwt = true
+import_map = "./functions/analyze-commitments/deno.json"
+entrypoint = "./functions/analyze-commitments/index.ts"

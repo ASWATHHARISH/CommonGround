@@ -1,0 +1,51 @@
+{
+  "name": "commonground",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --import tsx server/start.ts",
+    "dev:hosted": "vite --mode hosted",
+    "lint": "eslint .",
+    "check": "tsc --noEmit",
+    "build": "pnpm run check && vite build",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "test:live": "node --import tsx server/live.ts",
+    "test:http": "node --import tsx server/check-http.ts",
+    "demo": "node --import tsx server/start.ts --demo",
+    "test:bundle": "node --import tsx server/check-bundle.ts",
+    "build:vercel": "node scripts/check-hosted-env.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.0",
+    "lucide-react": "^0.544.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "@electric-sql/pglite": "^0.6.3",
+    "@eslint/js": "^9.36.0",
+    "@playwright/test": "^1.56.0",
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.4",
+    "eslint": "^9.36.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "prettier": "^3.6.2",
+    "tailwindcss": "^4.1.0",
+    "tsx": "^4.20.0",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.44.0",
+    "vite": "^7.1.7",
+    "vitest": "^4.0.0"
+  },
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": "24.x"
+  }
+}
